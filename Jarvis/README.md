@@ -16,6 +16,7 @@ The assistant integrates speech recognition, text-to-speech, external APIs and b
 
 ## System Architecture
 
+![image alt](https://github.com/draindraw/JARVIS/blob/f543add99f569d5161a439557bc4875c7dc1c07f/Jarvis/draindraw-JARVIS-diagram.png)
 
 The system consists of three major components:
 
